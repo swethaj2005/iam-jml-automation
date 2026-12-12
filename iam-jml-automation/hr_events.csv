@@ -1,0 +1,8 @@
+ticket,event,user_id,role,approved_by
+REQ001,joiner,asha,Advisor,manager1
+REQ002,joiner,ravi,Operations,manager2
+REQ003,joiner,meena,Advisor,
+REQ004,mover,asha,Operations,manager2
+REQ005,leaver,ravi,,manager2
+REQ006,mover,john,Advisor,manager1
+REQ007,joiner,kiran,Advisor,manager1
